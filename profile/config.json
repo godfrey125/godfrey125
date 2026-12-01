@@ -1,0 +1,66 @@
+{
+  "_note": "Edit this file to change what the cards say. Anything marked TODO is a placeholder - replace it, then set the matching \"sample\" flag to false.",
+  "username": "godfrey125",
+  "name": "",
+  "fallback_name": "Davinci",
+  "roles": [
+    "Full-Stack Developer",
+    "Mobile App Builder",
+    "Django + React Engineer",
+    "Freelance Web Developer"
+  ],
+  "location": "Dar es Salaam, Tanzania",
+  "college": "United African University of Tanzania",
+  "college_years": "",
+  "learning": "Cybersecurity and 3D on the web",
+  "status": "building Wizz",
+
+  "about": [
+    ["Hey! Who are you?", "I'm {name}, a full-stack developer from Dar es Salaam, Tanzania."],
+    ["What do you build?", "Mobile apps, web platforms and the APIs behind them: Flutter and React Native screens on top of Django backends."],
+    ["What are you working on now?", "Wizz, a Capacitor app with a short-form video editor, and BarokiPro, a livestream studio platform with M-Pesa payments."],
+    ["What's next?", "Going deeper into cybersecurity and 3D on the web. Always open to collaborate, so say hi!"]
+  ],
+
+  "orbit": ["python", "django", "react", "flutter", "javascript", "typescript", "supabase", "docker"],
+
+  "stack": [
+    {"title": "LANGUAGES & FRONTEND", "color": "#FF8A3D",
+     "items": ["python", "javascript", "typescript", "dart", "html5", "css", "react", "nextdotjs", "tailwindcss", "vite", "threedotjs", "redux"]},
+    {"title": "MOBILE & BACKEND", "color": "#FFD45C",
+     "items": ["flutter", "expo", "capacitor", "ionic", "android", "django", "fastapi", "nodedotjs", "express", "celery", "socketdotio", "firebase"]},
+    {"title": "DATA & DEVOPS", "color": "#8FD694",
+     "items": ["postgresql", "mysql", "redis", "supabase", "sqlite", "docker", "nginx", "linux", "git", "githubactions", "vercel", "figma"]}
+  ],
+
+  "projects": [
+    {"name": "Wizz", "desc": "React app shipped to Android with Capacitor, with a built-in short-form video editor.",
+     "lang": "TypeScript", "tech": ["react", "capacitor", "typescript", "vercel"], "url": "https://github.com/godfrey125?tab=repositories&q=wizz"},
+    {"name": "Agiza", "desc": "Food delivery app for the Tanzanian market with vendor orders and live courier tracking.",
+     "lang": "Dart", "tech": ["flutter", "django", "capacitor", "postgresql"], "url": "https://github.com/godfrey125/agiza_web"},
+    {"name": "BongoMix", "desc": "Tanzanian social news platform with a cached news feed and background jobs.",
+     "lang": "Python", "tech": ["django", "react", "redis", "celery"], "url": "https://github.com/godfrey125?tab=repositories&q=bongomix"},
+    {"name": "BarokiPro", "desc": "Livestream production studio web app with M-Pesa payments and PWA support.",
+     "lang": "TypeScript", "tech": ["tanstack", "react", "tailwindcss", "supabase"], "url": "https://github.com/godfrey125?tab=repositories&q=barokipro"}
+  ],
+
+  "platforms_sample": true,
+  "platforms": [
+    {"name": "LeetCode", "icon": "leetcode", "value": 120, "unit": "solved", "detail": "TODO: rating / badge", "goal": 300},
+    {"name": "CodeChef", "icon": "codechef", "value": 2, "unit": "star", "detail": "TODO: max rating", "goal": 5},
+    {"name": "GeeksforGeeks", "icon": "geeksforgeeks", "value": 90, "unit": "solved", "detail": "TODO: coding score", "goal": 300},
+    {"name": "HackerRank", "icon": "hackerrank", "value": 5, "unit": "badges", "detail": "TODO: top skill", "goal": 10}
+  ],
+
+  "links": [
+    {"label": "GitHub", "icon": "github", "url": "https://github.com/godfrey125"},
+    {"label": "Email", "icon": "gmail", "url": "mailto:TODO@example.com"},
+    {"label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/TODO"},
+    {"label": "LeetCode", "icon": "leetcode", "url": "https://leetcode.com/u/TODO"},
+    {"label": "CodeChef", "icon": "codechef", "url": "https://www.codechef.com/users/TODO"},
+    {"label": "GfG", "icon": "geeksforgeeks", "url": "https://www.geeksforgeeks.org/user/TODO"},
+    {"label": "HackerRank", "icon": "hackerrank", "url": "https://www.hackerrank.com/profile/TODO"}
+  ],
+
+  "footer": "Thanks for stopping by — let's build something that scales."
+}
