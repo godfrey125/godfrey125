@@ -376,7 +376,9 @@ def fetch_live(login):
 
 def fetch_achievements(login):
     try:
-        html = http(f"https://github.com/{login}?tab=achievements").decode("utf-8", "replace")
+        html = http(f"https://github.com/{login}?tab=achievements",
+                    headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36",
+                             "Accept": "text/html"}).decode("utf-8", "replace")
     except Exception as e:
         print("  achievements: unavailable", e)
         return None
